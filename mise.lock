@@ -43,9 +43,9 @@ backend = "cargo:git-cliff"
 specifiers = ["2.14.2"]
 
 [[tools.poetry]]
-version = "2.5.1"
+version = "2.5.3"
 backend = "vfox:poetry"
-specifiers = ["2.5.1"]
+specifiers = ["2.5.3"]
 
 [[tools.python]]
 version = "3.10.22"
